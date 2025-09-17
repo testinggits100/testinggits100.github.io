@@ -1,0 +1,29 @@
+<script>
+// Universal Header Functionality
+// This script handles mobile menu functionality across all pages
+
+// Initialize header functionality
+function initializeHeader() {
+    // Mobile menu toggle functionality
+    const mobileMenuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    
+    if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!mobileMenuButton.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    }
+}
+
+// Initialize header functionality when DOM is ready
+document.addEventListener('DOMContentLoaded', function() {
+    initializeHeader();
+});
+</script> 

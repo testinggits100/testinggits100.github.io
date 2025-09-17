@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - SEDS</title>
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white navbar-shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="/" class="text-2xl font-bold text-club-blue font-mono">
+                            <span class="text-club-navy">NU</span>SEDS
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="<%= currentPage === 'home' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono">
+                        Home
+                    </a>
+                    <!-- About Dropdown -->
+                    <div class="relative group">
+                        <button class="<%= currentPage === 'about' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono flex items-center">
+                            About
+                            <svg class="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div class="absolute left-0 mt-0 w-48 bg-white border border-gray-200 rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="/about/lunabotics" class="block px-4 py-2 text-sm text-gray-700 font-mono hover:text-club-blue hover:bg-gray-100">Lunabotics</a>
+                            <a href="/about/nest" class="block px-4 py-2 text-sm text-gray-700 font-mono hover:text-club-blue hover:bg-gray-100">NEST</a>
+                            <a href="/about/suits" class="block px-4 py-2 text-sm text-gray-700 font-mono hover:text-club-blue hover:bg-gray-100">SUITS</a>
+                        </div>
+                    </div>
+                    <a href="/events" class="<%= currentPage === 'events' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono">
+                        Events
+                    </a>
+                    <a href="/contact" class="<%= currentPage === 'contact' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono">
+                        Contact
+                    </a>
+                    <a href="#" class="bg-club-blue text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-club-navy transition-colors font-mono">
+                        [INIT_SESSION]
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button text-gray-700 hover:text-club-blue focus:outline-none focus:text-club-blue">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="/" class="<%= currentPage === 'home' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-3 py-2 text-base font-medium font-mono">
+                    Home
+                </a>
+                <div class="px-3 py-2 text-base font-medium font-mono text-gray-700">About</div>
+                <a href="/about/lunabotics" class="text-gray-700 hover:text-club-blue hover:bg-gray-100 block px-6 py-2 text-sm font-medium font-mono">
+                    Lunabotics
+                </a>
+                <a href="/about/nest" class="text-gray-700 hover:text-club-blue hover:bg-gray-100 block px-6 py-2 text-sm font-medium font-mono">
+                    NEST
+                </a>
+                <a href="/about/suits" class="text-gray-700 hover:text-club-blue hover:bg-gray-100 block px-6 py-2 text-sm font-medium font-mono">
+                    SUITS
+                </a>
+                <a href="/events" class="<%= currentPage === 'events' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-3 py-2 text-base font-medium font-mono">
+                    Events
+                </a>
+                <a href="/contact" class="<%= currentPage === 'contact' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-3 py-2 text-base font-medium font-mono">
+                    Contact
+                </a>
+                <a href="#" class="bg-club-blue text-white block px-3 py-2 text-base font-medium hover:bg-club-navy font-mono">
+                    [INIT_SESSION]
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <%- body %>
+    </main>
+
+    <!-- Universal Header Script -->
+    <%- include('partials/header-script') %>
+
+    <!-- Footer -->
+    <footer class="bg-club-navy text-white mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4 font-mono">SEDS.northeastern</h3>
+                    <p class="text-gray-300 mb-4 font-mono text-sm">
+                        // Students for Exploration && Development of Space<br>
+                        // Building next-generation space exploration systems
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 font-mono">navigation[]</h4>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li><a href="/" class="text-gray-300 hover:text-white transition-colors">./home</a></li>
+                        <li><a href="/about/lunabotics" class="text-gray-300 hover:text-white transition-colors">./lunabotics</a></li>
+                        <li><a href="/about/nest" class="text-gray-300 hover:text-white transition-colors">./nest</a></li>
+                        <li><a href="/about/suits" class="text-gray-300 hover:text-white transition-colors">./suits</a></li>
+                        <li><a href="/events" class="text-gray-300 hover:text-white transition-colors">./events</a></li>
+                        <li><a href="/contact" class="text-gray-300 hover:text-white transition-colors">./contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 font-mono">social_links[]</h4>
+                    <ul class="space-y-2 font-mono text-sm">
+                        <li><a href="https://twitter.com/sedsnu" target="_blank" class="text-gray-300 hover:text-white transition-colors">./twitter</a></li>
+                        <li><a href="https://www.instagram.com/northeastern.seds/" target="_blank" class="text-gray-300 hover:text-white transition-colors">./instagram</a></li>
+                        <li><a href="https://www.facebook.com/sedsnu" target="_blank" class="text-gray-300 hover:text-white transition-colors">./facebook</a></li>
+                        <li><a href="https://www.linkedin.com/company/northeastern-seds/" target="_blank" class="text-gray-300 hover:text-white transition-colors">./linkedin</a></li>
+                        <li><a href="https://sedsnortheastern.slack.com/unsupported-geo" target="_blank" class="text-gray-300 hover:text-white transition-colors">./slack</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Team Social Media Section -->
+            <div class="border-t border-gray-700 mt-8 pt-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 font-mono text-gray-300">// rover_team.social_media[]</h4>
+                        <ul class="space-y-2 font-mono text-sm">
+                            <li><a href="https://www.northeasternrover.com" target="_blank" class="text-gray-400 hover:text-white transition-colors">./website</a></li>
+                            <li><a href="https://www.instagram.com/nu.rover/" target="_blank" class="text-gray-400 hover:text-white transition-colors">./instagram</a></li>
+                            <li><a href="https://www.youtube.com/@NURover" target="_blank" class="text-gray-400 hover:text-white transition-colors">./youtube</a></li>
+                            <li><a href="https://www.linkedin.com/company/northeasternrover/" target="_blank" class="text-gray-400 hover:text-white transition-colors">./linkedin</a></li>
+                        </ul>
+                    </div>
+                    <div class="font-mono text-sm text-gray-400 space-y-1">
+                        <div>// publicity_and_outreach:</div>
+                        <div>// specialized_team_platforms</div>
+                        <div>// rover: mars_exploration_robotics</div>
+                        <div>// established: multi_platform_presence</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300 font-mono text-sm">&copy; 2024 SEDS-NU. All rights reserved. // END_OF_FILE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile menu toggle script -->
+    <script>
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html> 

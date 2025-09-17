@@ -1,0 +1,261 @@
+
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - SEDS</title>
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Metallic gradient background - matching homepage */
+
+        
+        /* Metallic form styling */
+        .metal-form {
+            background: linear-gradient(145deg, #2d3748, #1a202c);
+            border: 2px solid #4a5568;
+            box-shadow: 
+                inset 0 2px 4px rgba(255, 255, 255, 0.1),
+                0 4px 8px rgba(0, 0, 0, 0.3),
+                0 0 20px rgba(59, 130, 246, 0.2);
+        }
+        
+        /* Metallic input fields */
+        .metal-input {
+            background: linear-gradient(145deg, #374151, #1f2937);
+            border: 1px solid #4b5563;
+            color: #e5e7eb;
+            box-shadow: 
+                inset 0 2px 4px rgba(0, 0, 0, 0.3),
+                0 1px 2px rgba(255, 255, 255, 0.1);
+        }
+        
+        .metal-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 
+                inset 0 2px 4px rgba(0, 0, 0, 0.3),
+                0 0 0 2px rgba(59, 130, 246, 0.2),
+                0 0 10px rgba(59, 130, 246, 0.3);
+        }
+        
+        /* Metallic button */
+        .metal-button {
+            background: linear-gradient(145deg, #3b82f6, #1e40af);
+            border: 1px solid #2563eb;
+            box-shadow: 
+                inset 0 1px 2px rgba(255, 255, 255, 0.2),
+                0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .metal-button:hover {
+            background: linear-gradient(145deg, #2563eb, #1d4ed8);
+            box-shadow: 
+                inset 0 1px 2px rgba(255, 255, 255, 0.2),
+                0 4px 8px rgba(0, 0, 0, 0.4),
+                0 0 15px rgba(59, 130, 246, 0.3);
+        }
+        
+        /* HUD-style elements */
+        .hud-corner {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #3b82f6;
+        }
+        
+        .hud-corner.top-left {
+            top: 0;
+            left: 0;
+            border-right: none;
+            border-bottom: none;
+        }
+        
+        .hud-corner.top-right {
+            top: 0;
+            right: 0;
+            border-left: none;
+            border-bottom: none;
+        }
+        
+        .hud-corner.bottom-left {
+            bottom: 0;
+            left: 0;
+            border-right: none;
+            border-top: none;
+        }
+        
+        .hud-corner.bottom-right {
+            bottom: 0;
+            right: 0;
+            border-left: none;
+            border-top: none;
+        }
+        
+        /* Scanning line effect */
+        .scan-line {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+            animation: scan 3s ease-in-out infinite;
+        }
+        
+        @keyframes scan {
+            0%, 100% { top: 0; opacity: 1; }
+            50% { top: 100%; opacity: 0.5; }
+        }
+        
+        /* Glitch effect for headings */
+        .glitch {
+            position: relative;
+            color: #e5e7eb;
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5rem;
+            animation: glitch 2s infinite;
+        }
+        
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            10% { transform: translate(-2px, 2px); }
+            20% { transform: translate(2px, -2px); }
+            30% { transform: translate(-2px, -2px); }
+            40% { transform: translate(2px, 2px); }
+            50% { transform: translate(-2px, 2px); }
+            60% { transform: translate(2px, -2px); }
+            70% { transform: translate(-2px, -2px); }
+            80% { transform: translate(2px, 2px); }
+            90% { transform: translate(-2px, 2px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+<%- include('partials/header') %>
+
+    <!-- Hero Section -->
+    <section class="seds-hero-gradient text-white py-24 relative overflow-hidden">
+        <div class="scan-line"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center relative">
+                <!-- HUD Corners -->
+                <div class="hud-corner top-left"></div>
+                <div class="hud-corner top-right"></div>
+                <div class="hud-corner bottom-left"></div>
+                <div class="hud-corner bottom-right"></div>
+                
+                <div class="font-mono text-sm mb-4 text-blue-200">
+                    $ ./initiate_contact_protocol.sh --target=SEDS_COMMAND
+                </div>
+                <h1 class="glitch mb-8 font-mono">
+                    CONTACT
+                </h1>
+                <p class="text-xl md:text-2xl font-semibold mb-4 text-blue-200 font-mono">
+                    <span class="text-yellow-300">// ESTABLISH_COMMUNICATION_LINK</span>
+                </p>
+                <div class="font-mono text-sm mb-8 text-blue-200 bg-black bg-opacity-30 p-4 rounded border-l-4 border-blue-400 max-w-md mx-auto">
+                    <div>STATUS: [AWAITING_TRANSMISSION]</div>
+                    <div>PROTOCOL: SECURE_CHANNEL_OPEN</div>
+                    <div>ENCRYPTION: AES-256_ENABLED</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="metal-form rounded-lg p-8 md:p-12 relative">
+                <!-- HUD Corners for form -->
+                <div class="hud-corner top-left"></div>
+                <div class="hud-corner top-right"></div>
+                <div class="hud-corner bottom-left"></div>
+                <div class="hud-corner bottom-right"></div>
+                
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 font-mono">
+                        SEND.transmission()
+                    </h2>
+                    <p class="text-gray-300 font-mono">
+                        Initialize secure communication channel with SEDS command
+                    </p>
+                </div>
+                
+                <form class="space-y-6" method="POST" action="/contact">
+                    <!-- Name Field -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-blue-400 mb-2 font-mono">
+                            name:
+                        </label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            required
+                            class="w-full px-4 py-3 metal-input rounded font-mono text-sm placeholder-gray-400" 
+                            placeholder="Enter your name..."
+                        >
+                    </div>
+                    
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-blue-400 mb-2 font-mono">
+                            email:
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required
+                            class="w-full px-4 py-3 metal-input rounded font-mono text-sm placeholder-gray-400" 
+                            placeholder="your.email@domain.com"
+                        >
+                    </div>
+                    
+                    <!-- Message Field -->
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-blue-400 mb-2 font-mono">
+                            message content:
+                        </label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            rows="6" 
+                            required
+                            class="w-full px-4 py-3 metal-input rounded font-mono text-sm placeholder-gray-400" 
+                            placeholder="Your message here..."
+                        ></textarea>
+                    </div>
+                
+                    <!-- Submit Button -->
+                    <div class="text-center pt-4">
+                        <button 
+                            type="submit" 
+                            class="metal-button text-white px-8 py-3 rounded font-semibold font-mono text-sm transition-all duration-200 hover:shadow-lg"
+                        >
+                            [TRANSMIT_MESSAGE] →
+                        </button>
+                    </div>
+                </form>
+                
+                <div class="mt-8 p-4 bg-black bg-opacity-40 rounded border-l-4 border-green-400">
+                    <div class="font-mono text-xs text-green-400 mb-2">/** TRANSMISSION_NOTES */</div>
+                    <p class="text-gray-300 font-mono text-sm">
+                        All communications are encrypted and routed through secure channels. 
+                        Response time: 24-48 hours standard. For urgent matters, contact through 
+                        our primary communication arrays listed in the footer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<%- include('partials/footer') %>
+
+    <!-- Universal Header Script -->
+    <%- include('partials/header-script') %>

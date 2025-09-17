@@ -1,0 +1,180 @@
+<%- include('layout', { body: `
+    <!-- Page Header -->
+    <section class="bg-club-blue text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Events</h1>
+            <p class="text-xl max-w-2xl mx-auto">
+                Discover exciting upcoming events and see what we've been up to lately.
+            </p>
+        </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Upcoming Events</h2>
+                <p class="text-lg text-gray-600">Don't miss out on these exciting activities</p>
+            </div>
+            
+            <div class="space-y-8">
+                <!-- Event 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3 bg-club-light-blue h-64 md:h-auto flex items-center justify-center">
+                            <span class="text-white text-xl font-semibold">Event Image</span>
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <div class="text-sm text-club-blue font-semibold mb-2">March 15, 2024 • 6:00 PM - 9:00 PM</div>
+                                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Welcome Week Mixer</h3>
+                                    <div class="text-gray-600 mb-4">📍 Student Center, Room 201</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Upcoming</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">
+                                Join us for an evening of networking, games, and getting to know your fellow club members. 
+                                We'll have food, drinks, and plenty of opportunities to make new connections. Perfect for 
+                                new and returning members!
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="text-sm text-gray-500">50 attending</div>
+                                <button class="bg-club-blue text-white px-6 py-2 rounded-lg hover:bg-club-navy transition-colors">
+                                    RSVP Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3 bg-club-light-blue h-64 md:h-auto flex items-center justify-center">
+                            <span class="text-white text-xl font-semibold">Event Image</span>
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <div class="text-sm text-club-blue font-semibold mb-2">March 22, 2024 • 2:00 PM - 5:00 PM</div>
+                                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Leadership Workshop</h3>
+                                    <div class="text-gray-600 mb-4">📍 Business Building, Conference Room A</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Upcoming</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">
+                                Develop your leadership skills with interactive workshops and expert speakers. Learn about 
+                                effective communication, team management, and personal branding. Open to all members!
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="text-sm text-gray-500">25 attending</div>
+                                <button class="bg-club-blue text-white px-6 py-2 rounded-lg hover:bg-club-navy transition-colors">
+                                    RSVP Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3 bg-club-light-blue h-64 md:h-auto flex items-center justify-center">
+                            <span class="text-white text-xl font-semibold">Event Image</span>
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <div class="flex items-start justify-between mb-4">
+                                <div>
+                                    <div class="text-sm text-club-blue font-semibold mb-2">March 29, 2024 • 9:00 AM - 3:00 PM</div>
+                                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Community Service Day</h3>
+                                    <div class="text-gray-600 mb-4">📍 Local Community Center</div>
+                                </div>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Upcoming</span>
+                            </div>
+                            <p class="text-gray-600 mb-6">
+                                Make a difference in our community while bonding with fellow club members. We'll be 
+                                volunteering at the local community center, helping with various projects and activities.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="text-sm text-gray-500">40 attending</div>
+                                <button class="bg-club-blue text-white px-6 py-2 rounded-lg hover:bg-club-navy transition-colors">
+                                    RSVP Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Past Events -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Past Events</h2>
+                <p class="text-lg text-gray-600">Check out what we've been up to</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Past Event 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center">
+                        <span class="text-gray-600 text-lg font-semibold">Event Photo</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">February 14, 2024</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Valentine's Day Social</h3>
+                        <p class="text-gray-600 mb-4">A fun evening celebrating friendship and community with games, music, and treats.</p>
+                        <div class="text-sm text-gray-500">75 attended</div>
+                    </div>
+                </div>
+
+                <!-- Past Event 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center">
+                        <span class="text-gray-600 text-lg font-semibold">Event Photo</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">January 20, 2024</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Career Fair Prep Workshop</h3>
+                        <p class="text-gray-600 mb-4">Professional development session helping members prepare for career opportunities.</p>
+                        <div class="text-sm text-gray-500">45 attended</div>
+                    </div>
+                </div>
+
+                <!-- Past Event 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-300 flex items-center justify-center">
+                        <span class="text-gray-600 text-lg font-semibold">Event Photo</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">December 15, 2023</div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Holiday Party</h3>
+                        <p class="text-gray-600 mb-4">End-of-semester celebration with food, awards, and holiday cheer.</p>
+                        <div class="text-sm text-gray-500">120 attended</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Calendar -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Stay Updated</h2>
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+                Never miss an event! Subscribe to our calendar or follow us on social media for the latest updates.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-club-blue text-white px-8 py-3 rounded-lg font-semibold hover:bg-club-navy transition-colors">
+                    Subscribe to Calendar
+                </button>
+                <button class="border-2 border-club-blue text-club-blue px-8 py-3 rounded-lg font-semibold hover:bg-club-blue hover:text-white transition-colors">
+                    Get Notifications
+                </button>
+            </div>
+        </div>
+    </section>
+` }) %> 

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NURover - SEDS</title>
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+<%- include('partials/header') %>
+
+    <!-- Hero Section -->
+    <section class="seds-hero-gradient text-white py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <!-- NURover Logo -->
+                <div class="nurover-logo-container mb-8" style="opacity: 0; transform: translateY(-50px);">
+                    <div class="w-64 h-64 mx-auto bg-white bg-opacity-10 rounded-full flex items-center justify-center backdrop-blur-sm">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-4">🤖</div>
+                            <div class="font-mono text-xl">NU</div>
+                            <div class="font-mono text-sm">ROVER</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- NURover Title -->
+                <h1 class="text-6xl md:text-8xl lg:text-9xl font-bold mb-8 font-mono fade-in-element" style="opacity: 0;">
+                    NUROVER
+                </h1>
+                
+                <!-- Main Description -->
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-8 text-blue-200 fade-in-element" style="opacity: 0;">
+                    University Rover Challenge Team
+                </h2>
+                
+                <div class="font-mono text-sm mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    $ ./team_info.sh --members=50+ --competitions=URC,CIRC --rover=watney_mark_vi
+                </div>
+                
+                <p class="text-xl md:text-3xl font-semibold mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    <span class="font-mono text-lg block mb-2">// TEAM_TYPE:</span>
+                    <span>Multidisciplinary Rover Development Team</span>
+                </p>
+                
+                <div class="font-mono text-sm mb-8 text-blue-200 bg-black bg-opacity-20 p-4 rounded border-l-4 border-yellow-300 fade-in-element" style="opacity: 0;">
+                    <div>STATUS: [ACTIVE_COMPETITION_TEAM]</div>
+                    <div>MEMBERS: 50+_UNDERGRADUATE_STUDENTS</div>
+                    <div>ACHIEVEMENT: 2025.URC_3RD_PLACE</div>
+                    <div>ACHIEVEMENT: 2025.CIRC_4TH_PLACE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Overview Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // TEAM_OVERVIEW --students=talented --location=boston --diversity=true
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    team.initialize()
+                </h2>
+            </div>
+            
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 font-mono">
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** TEAM_FOUNDATION */</div>
+                    <p>
+                        We are a talented group of students from <strong>Northeastern University</strong> in Boston, MA.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** TEAM_COMPOSITION */</div>
+                    <p>
+                        Our team is composed of students from a variety of majors, including <strong>engineering</strong>, <strong>computer science</strong>, and <strong>life science</strong>. We are made up of <strong>50+ undergraduate students</strong> and compete in the University Rover Challenge (URC) and the Canadian International Rover Challenge (CIRC).
+                    </p>
+                </div>
+                
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** ACHIEVEMENTS_2025 */</div>
+                    <p>
+                        In 2025, our rover, <strong>Watney Mark VI</strong>, placed <strong>3rd at URC</strong> and <strong>4th at CIRC</strong>!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Team Leadership Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // TEAM_LEADERSHIP --structure=co_leads --systems=specialized
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    leadership.structure[]
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">🚀</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Noah Buttner</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Team Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">💻</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Sam Damonti</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Software Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">💻</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Nico Rising</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Software Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚙️</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Dylan Wolter</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Mechanical Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚙️</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Brendan Manning</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Mechanical Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚙️</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Yassine Bakhouch</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Mechanical Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Spandana Machavarapu</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Electrical Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Andrei Oprea</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Electrical Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">🔬</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Jiajia Fu</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Life Detection Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">🔬</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Prisha Shrivastava</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Life Detection Co-Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">🚁</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Varun Dhar</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Drone Lead</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://sedsnortheastern.slack.com/signup#/domain-signup" target="_blank" class="bg-club-blue text-white px-8 py-3 rounded font-semibold hover:bg-club-navy transition-colors font-mono">
+                    [JOIN_NUROVER_TEAM] →
+                </a>
+            </div>
+        </div>
+    </section>
+
+<%- include('partials/footer') %>
+
+    <!-- Universal Header Script -->
+    <%- include('partials/header-script') %>
+
+    <!-- Page-specific scripts -->
+    <script>
+        // Typewriter effect
+        class TypeWriter {
+            constructor(element, speed = 50) {
+                this.element = element;
+                this.speed = speed;
+                this.originalText = element.textContent;
+                this.element.textContent = '';
+                this.element.style.borderRight = '2px solid #F05454';
+            }
+
+            async type() {
+                return new Promise((resolve) => {
+                    let i = 0;
+                    const timer = setInterval(() => {
+                        if (i < this.originalText.length) {
+                            this.element.textContent += this.originalText.charAt(i);
+                            i++;
+                        } else {
+                            clearInterval(timer);
+                            this.element.style.borderRight = 'none';
+                            resolve();
+                        }
+                    }, this.speed);
+                });
+            }
+        }
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Logo fade-in from top
+            const logoContainer = document.querySelector('.nurover-logo-container');
+            if (logoContainer) {
+                await new Promise(resolve => {
+                    logoContainer.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+                    logoContainer.style.opacity = '1';
+                    logoContainer.style.transform = 'translateY(0)';
+                    setTimeout(resolve, 1000);
+                });
+            }
+
+            // Fade in hero section elements sequentially
+            const fadeInElements = document.querySelectorAll('.fade-in-element');
+            for (let i = 0; i < fadeInElements.length; i++) {
+                const element = fadeInElements[i];
+                await new Promise(resolve => {
+                    element.style.transition = 'opacity 0.6s ease-out';
+                    element.style.opacity = '1';
+                    setTimeout(resolve, 400);
+                });
+            }
+
+            // Handle typewriter effects for other sections (if any)
+            const typewriterElements = document.querySelectorAll('.typewriter');
+            typewriterElements.forEach(el => {
+                if (!el.closest('.fade-in-element')) {
+                    el.style.opacity = '0';
+                }
+            });
+
+            // Show and type remaining typewriter elements
+            for (let i = 0; i < typewriterElements.length; i++) {
+                const element = typewriterElements[i];
+                if (!element.closest('.fade-in-element')) {
+                    element.style.transition = 'opacity 0.5s ease-out';
+                    element.style.opacity = '1';
+                    await new Promise(resolve => setTimeout(resolve, 300));
+                    
+                    const speed = element.dataset.speed ? parseInt(element.dataset.speed) : 50;
+                    const typewriter = new TypeWriter(element, speed);
+                    await typewriter.type();
+                    
+                    // Small delay between elements
+                    await new Promise(resolve => setTimeout(resolve, 200));
+                }
+            }
+        });
+    </script>
+</body>
+</html> 

@@ -1,0 +1,151 @@
+<%- include('layout', { body: `
+    <!-- Page Header -->
+    <section class="bg-club-blue text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">About CollegeClub</h1>
+            <p class="text-xl max-w-2xl mx-auto">
+                Learn more about our mission, values, and the amazing community we've built together.
+            </p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Founded in 2020, CollegeClub began as a small group of passionate students who wanted to create 
+                        meaningful connections and opportunities for personal growth on campus.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Today, we've grown into one of the most active and inclusive student organizations, with over 500 
+                        members from diverse backgrounds and academic disciplines.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        Our club continues to evolve, but our core mission remains the same: to provide a supportive 
+                        community where students can learn, grow, and make lasting friendships.
+                    </p>
+                </div>
+                <div class="bg-club-light-blue rounded-lg h-96 flex items-center justify-center">
+                    <span class="text-white text-2xl font-semibold">Club Photo</span>
+                </div>
+            </div>
+
+            <!-- Mission & Values -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8">Our Mission & Values</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <div class="w-16 h-16 bg-club-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Community</h3>
+                        <p class="text-gray-600">
+                            We believe in creating an inclusive environment where every member feels valued and supported.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <div class="w-16 h-16 bg-club-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Excellence</h3>
+                        <p class="text-gray-600">
+                            We strive for excellence in everything we do, from our events to our member experiences.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <div class="w-16 h-16 bg-club-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Growth</h3>
+                        <p class="text-gray-600">
+                            We are committed to personal and collective growth through learning and new experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leadership Team -->
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8">Leadership Team</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-gray-600">Photo</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Sarah Johnson</h3>
+                        <p class="text-club-blue font-medium">President</p>
+                        <p class="text-sm text-gray-600 mt-2">Computer Science Major</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-gray-600">Photo</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Michael Chen</h3>
+                        <p class="text-club-blue font-medium">Vice President</p>
+                        <p class="text-sm text-gray-600 mt-2">Business Administration</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-gray-600">Photo</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Emily Davis</h3>
+                        <p class="text-club-blue font-medium">Treasurer</p>
+                        <p class="text-sm text-gray-600 mt-2">Accounting Major</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-gray-600">Photo</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">James Wilson</h3>
+                        <p class="text-club-blue font-medium">Secretary</p>
+                        <p class="text-sm text-gray-600 mt-2">Communications Major</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold text-gray-900">By the Numbers</h2>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-club-blue mb-2">500+</div>
+                    <div class="text-gray-600">Active Members</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-club-blue mb-2">50+</div>
+                    <div class="text-gray-600">Events per Year</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-club-blue mb-2">15+</div>
+                    <div class="text-gray-600">Partner Organizations</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-club-blue mb-2">4</div>
+                    <div class="text-gray-600">Years Strong</div>
+                </div>
+            </div>
+        </div>
+    </section>
+` }) %> 

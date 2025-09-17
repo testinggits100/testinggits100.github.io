@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunabotics - SEDS</title>
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+<%- include('partials/header') %>
+
+    <!-- Hero Section -->
+    <section class="seds-hero-gradient text-white py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <!-- Lunabotics Logo -->
+                <div class="lunabotics-logo-container mb-8" style="opacity: 0; transform: translateY(-50px);">
+                    <img src="/images/lunabotics.jpg" alt="NEST Logo" class="w-64 h-64 mx-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div class="w-64 h-64 mx-auto bg-white bg-opacity-10 rounded-full flex items-center justify-center backdrop-blur-sm" style="display: none;">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-4">🤖</div>
+                            <div class="font-mono text-xl">NU</div>
+                            <div class="font-mono text-sm">LUNABOTICS</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lunabotics Title -->
+                <h1 class="text-6xl md:text-8xl lg:text-9xl font-bold mb-8 font-mono fade-in-element" style="opacity: 0;">
+                    NU LUNABOTICS
+                </h1>
+                
+                <!-- Main Description -->
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-8 text-blue-200 fade-in-element" style="opacity: 0;">
+                    Robot Rover Competition
+                </h2>
+                
+                <div class="font-mono text-sm mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    $ ./project_info.sh --name=lunabotics --status=active
+                </div>
+                
+                <p class="text-xl md:text-3xl font-semibold mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    <span class="font-mono text-lg block mb-2">// PROJECT_TYPE:</span>
+                    <span>Competition Robot Engineering</span>
+                </p>
+                
+                <div class="font-mono text-sm mb-8 text-blue-200 bg-black bg-opacity-20 p-4 rounded border-l-4 border-yellow-300 fade-in-element" style="opacity: 0;">
+                    <div>STATUS: [ACTIVE_DEVELOPMENT]</div>
+                    <div>STARTED: 2024.SPRING</div>
+                    <div>PARENT_ORG: SEDS-NU</div>
+                    <div>FOUNDED_BY: NU_ROVER.member</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // ABOUT_TEAM --location=boston --university=northeastern
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    team.about()
+                </h2>
+            </div>
+            
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 font-mono">
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** TEAM_DESCRIPTION */</div>
+                    <p>
+                        We are a talented group of students from Northeastern University in Boston, MA. NU Lunabotics is a team of mechanical, electrical, and computer engineers as well as software engineers building a competition robot from the ground-up. We are a project team of NU SEDS (Students for the Exploration and Development of Space) and we were started in 2024 by a member of NU Rover. We have been creating lunar robots ever since!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Challenge Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // CHALLENGE_OVERVIEW --agency=nasa --program=artemis
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    nasa.challenge[]
+                </h2>
+            </div>
+            
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 font-mono">
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** CHALLENGE_CONTEXT */</div>
+                    <p class="mb-4">
+                        🌙 <strong>The challenge is created by NASA to help the Artemis Program.</strong>
+                    </p>
+                    <p>
+                        Lunar Regolith ("Moon Dust") is comparable to very fine sand with jagged edges as sharp as glass. This is because the moon has no atmosphere and therefore no friction. Therefore, when a rocket takes off, it blows high-speed lunar regolith at anything on the lunar surface. Therefore, we need to create a <strong>berm</strong>, or a circular mound around the launch site, that will block this regolith.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** MISSION_OBJECTIVE */</div>
+                    <p>
+                        We are creating a lunar robot to <strong>autonomously navigate the lunar surface</strong>, <strong>excavate lunar regolith</strong>, and <strong>construct a berm</strong>. Our robot will need to operate in the harsh lunar environment while performing complex construction tasks to protect future lunar infrastructure.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Competition Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // COMPETITION_INFO --event=cosmic --location=iowa_state
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    competition.cosmic[]
+                </h2>
+            </div>
+            
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 font-mono">
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** COMPETITION_DETAILS */</div>
+                    <p class="mb-4">
+                        🇺🇸 <strong>The CoSMiC Challenge attracts teams of students from all over the country.</strong>
+                    </p>
+                    <p class="mb-4">
+                        Teams apply from all over the country in <strong>September</strong> to the <a href="https://www.nasa.gov/learning-resources/lunabotics-challenge/" target="_blank" class="text-blue-600 hover:text-blue-800">NASA Lunabotics Challenge</a>. Our team hopes to go in <strong>2026</strong>.
+                    </p>
+                    <p>
+                        We will be competing in the <strong>Iowa State University CoSMiC Challenge</strong> from <strong>May 21-24</strong> against teams from all over the country.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-yellow-300">
+                    <div class="text-sm text-gray-700 mb-2 font-mono">/** COMPETITION_RESOURCES */</div>
+                    <div class="space-y-2 text-sm">
+                        <div><strong>Discord:</strong> <a href="https://discord.gg/Q97qPMZX" target="_blank" class="text-blue-600 hover:text-blue-800">Join our Discord</a></div>
+                        <div><strong>Competition Guide:</strong> CoSMiC Guidebook 2025</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Structure Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // TEAM_STRUCTURE --subteams=3 --systems=active --projects=assigned
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    structure.breakdown[]
+                </h2>
+            </div>
+            
+            <div class="mb-8 bg-white p-6 rounded border-l-4 border-club-blue font-mono text-sm">
+                <p class="mb-4">The <strong>NU Lunabotics</strong> team is broken up into three sub-teams: ⚙️<strong>Mechanical</strong>⚙️, ⚡<strong>Electrical</strong>⚡, and 🖥️<strong>Software</strong>💻. These sub-teams are responsible for the various components of the robot.</p>
+                <p>Each sub-team consists of <strong>systems</strong>, which are large parts of the robot that have 4-5 people working on at a time. Each system is composed of <strong>projects</strong>, which are smaller self-contained tasks that usually have 1 or 2 people working on them at a time.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-4 font-mono">/** MECHANICAL_SYSTEMS */</div>
+                    <h3 class="text-lg font-bold mb-4">⚙️ MECHANICAL ⚙️</h3>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-sm mb-2">🚗 Mobility System 🚗</h4>
+                        <ul class="text-xs space-y-1 ml-4">
+                            <li>• Swerve Module</li>
+                            <li>• Chassis</li>
+                            <li>• Rocker Suspension</li>
+                            <li>• Grouser Wheel</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-sm mb-2">⛏️ Construction System ⛏️</h4>
+                        <ul class="text-xs space-y-1 ml-4">
+                            <li>• Chain Regolith Excavator</li>
+                            <li>• Regolith Container</li>
+                            <li>• Regolith Depositor</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-4 font-mono">/** ELECTRICAL_SYSTEMS */</div>
+                    <h3 class="text-lg font-bold mb-4">⚡ ELECTRICAL ⚡</h3>
+                    
+                    <div>
+                        <h4 class="font-semibold text-sm mb-2">🔋 Power System 🔋</h4>
+                        <ul class="text-xs space-y-1 ml-4">
+                            <li>• 12V → 5V Regulator PCB</li>
+                            <li>• 12V Power Rail</li>
+                            <li>• 5V Power Rail</li>
+                            <li>• Swerve Drive Control PCB</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-4 font-mono">/** SOFTWARE_SYSTEMS */</div>
+                    <h3 class="text-lg font-bold mb-4">💻 SOFTWARE 💻</h3>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-sm mb-2">💡 Sensor System 💡</h4>
+                        <ul class="text-xs space-y-1 ml-4">
+                            <li>• Serial Communication</li>
+                            <li>• LiDAR object detection</li>
+                            <li>• UWB trilateration</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h4 class="font-semibold text-sm mb-2">🌐 Control System</h4>
+                        <ul class="text-xs space-y-1 ml-4">
+                            <li>• Frontend GUI</li>
+                            <li>• Web-socket communications</li>
+                            <li>• ROS2 (Robot Operating System)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // TEAM_LEADERSHIP --structure=leads --subteams=3
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    leadership.team[]
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">🚀</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Matthew Geisel</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Project Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚙️</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Pia Stewart</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Mechanical Subteam Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">💻</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Isaac Spool</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Software Subteam Lead</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md text-center">
+                    <div class="w-20 h-20 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-1 font-mono">Quinn Mulhern</h4>
+                    <p class="text-club-blue font-medium font-mono text-sm">Electrical Subteam Lead</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://sedsnortheastern.slack.com/signup#/domain-signup" target="_blank" class="bg-club-blue text-white px-8 py-3 rounded font-semibold hover:bg-club-navy transition-colors font-mono">
+                    [JOIN_LUNABOTICS_TEAM] →
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+<%- include('partials/footer') %>
+
+    <!-- Universal Header Script -->
+    <%- include('partials/header-script') %>
+
+    <!-- Page-specific scripts -->
+    <script>
+        // Typewriter effect
+        class TypeWriter {
+            constructor(element, speed = 50) {
+                this.element = element;
+                this.speed = speed;
+                this.originalText = element.textContent;
+                this.element.textContent = '';
+                this.element.style.borderRight = '2px solid #F05454';
+            }
+
+            async type() {
+                return new Promise((resolve) => {
+                    let i = 0;
+                    const timer = setInterval(() => {
+                        if (i < this.originalText.length) {
+                            this.element.textContent += this.originalText.charAt(i);
+                            i++;
+                        } else {
+                            clearInterval(timer);
+                            this.element.style.borderRight = 'none';
+                            resolve();
+                        }
+                    }, this.speed);
+                });
+            }
+        }
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Logo fade-in from top
+            const logoContainer = document.querySelector('.lunabotics-logo-container');
+            if (logoContainer) {
+                await new Promise(resolve => {
+                    logoContainer.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+                    logoContainer.style.opacity = '1';
+                    logoContainer.style.transform = 'translateY(0)';
+                    setTimeout(resolve, 1000);
+                });
+            }
+
+            // Fade in hero section elements sequentially
+            const fadeInElements = document.querySelectorAll('.fade-in-element');
+            for (let i = 0; i < fadeInElements.length; i++) {
+                const element = fadeInElements[i];
+                await new Promise(resolve => {
+                    element.style.transition = 'opacity 0.6s ease-out';
+                    element.style.opacity = '1';
+                    setTimeout(resolve, 400);
+                });
+            }
+
+            // Handle typewriter effects for other sections (if any)
+            const typewriterElements = document.querySelectorAll('.typewriter');
+            typewriterElements.forEach(el => {
+                if (!el.closest('.fade-in-element')) {
+                    el.style.opacity = '0';
+                }
+            });
+
+            // Show and type remaining typewriter elements
+            for (let i = 0; i < typewriterElements.length; i++) {
+                const element = typewriterElements[i];
+                if (!element.closest('.fade-in-element')) {
+                    element.style.transition = 'opacity 0.5s ease-out';
+                    element.style.opacity = '1';
+                    await new Promise(resolve => setTimeout(resolve, 300));
+                    
+                    const speed = element.dataset.speed ? parseInt(element.dataset.speed) : 50;
+                    const typewriter = new TypeWriter(element, speed);
+                    await typewriter.type();
+                    
+                    // Small delay between elements
+                    await new Promise(resolve => setTimeout(resolve, 200));
+                }
+            }
+        });
+    </script>
+</body>
+</html> 

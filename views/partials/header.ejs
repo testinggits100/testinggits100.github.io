@@ -1,0 +1,79 @@
+    <!-- Navigation -->
+    <style>
+        .about-dropdown:hover .about-menu {
+            display: block;
+        }
+        .about-dropdown:hover .about-arrow {
+            transform: rotate(180deg);
+        }
+        .about-arrow {
+            transition: transform 0.2s ease-out;
+        }
+        .about-menu {
+            display: none;
+        }
+    </style>
+    <nav class="bg-white navbar-shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="/" class="text-2xl font-bold text-club-blue font-mono">
+                            <span class="text-club-navy">NU</span>SEDS
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="<%= currentPage === 'home' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono">
+                        Home
+                    </a>
+                    <!-- About Dropdown -->
+                    <div class="relative about-dropdown">
+                        <div class="<%= currentPage && currentPage.startsWith('about') ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono flex items-center cursor-pointer">
+                            About
+                            <svg class="about-arrow ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </div>
+                        <!-- Dropdown menu, hidden by default, shown on hover -->
+                        <div class="about-menu absolute left-0 top-full mt-16 w-48 bg-white border border-gray-200 rounded-md shadow-lg transition-all duration-200 z-50">
+                            <div class="px-4 py-2 text-xs text-gray-500 font-mono uppercase tracking-wider border-b border-gray-100">About</div>
+                            <a href="/about/astronomy" class="block px-4 py-2 text-sm <%= currentPage === 'astronomy' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> font-mono transition-colors duration-150">Astronomy</a>
+                            <a href="/about/lunabotics" class="block px-4 py-2 text-sm <%= currentPage === 'lunabotics' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> font-mono transition-colors duration-150">Lunabotics</a>
+                            <a href="/about/nest" class="block px-4 py-2 text-sm <%= currentPage === 'nest' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> font-mono transition-colors duration-150">NEST</a>
+                            <a href="/about/nurover" class="block px-4 py-2 text-sm <%= currentPage === 'nurover' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> font-mono transition-colors duration-150">NURover</a>
+                            <a href="/about/suits" class="block px-4 py-2 text-sm <%= currentPage === 'suits' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> font-mono transition-colors duration-150">SUITS</a>
+                        </div>
+                    </div>
+                    <a href="/contact" class="<%= currentPage === 'contact' ? 'text-club-blue border-b-2 border-club-blue' : 'text-gray-700 hover:text-club-blue' %> px-3 py-2 text-sm font-medium transition-colors font-mono">
+                        Contact
+                    </a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button text-gray-700 hover:text-club-blue focus:outline-none focus:text-club-blue">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="/" class="<%= currentPage === 'home' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-3 py-2 text-base font-medium font-mono">Home</a>
+                <div class="px-3 py-2 text-base font-medium font-mono <%= currentPage && currentPage.startsWith('about') ? 'text-club-blue' : 'text-gray-700' %>">About</div>
+                <a href="/about/astronomy" class="<%= currentPage === 'astronomy' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-6 py-2 text-sm font-medium font-mono">Astronomy</a>
+                <a href="/about/lunabotics" class="<%= currentPage === 'lunabotics' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-6 py-2 text-sm font-medium font-mono">Lunabotics</a>
+                <a href="/about/nest" class="<%= currentPage === 'nest' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-6 py-2 text-sm font-medium font-mono">NEST</a>
+                <a href="/about/nurover" class="<%= currentPage === 'nurover' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-6 py-2 text-sm font-medium font-mono">NURover</a>
+                <a href="/about/suits" class="<%= currentPage === 'suits' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-6 py-2 text-sm font-medium font-mono">SUITS</a>
+                <a href="/contact" class="<%= currentPage === 'contact' ? 'text-club-blue bg-gray-100' : 'text-gray-700 hover:text-club-blue hover:bg-gray-100' %> block px-3 py-2 text-base font-medium font-mono">Contact</a>
+            </div>
+        </div>
+    </nav> 

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the college club */
+.navbar-shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+}
+
+/* Define custom colors */
+.text-club-blue {
+  color: #1e40af;
+}
+
+.text-club-navy {
+  color: #1e3a8a;
+}
+
+.text-club-light-blue {
+  color: #3b82f6;
+}
+
+.bg-club-blue {
+  background-color: #1e40af;
+}
+
+.bg-club-navy {
+  background-color: #1e3a8a;
+}
+
+.bg-club-light-blue {
+  background-color: #3b82f6;
+}
+
+.border-club-blue {
+  border-color: #1e40af;
+}
+
+.hover\:text-club-blue:hover {
+  color: #1e40af;
+}
+
+.hover\:text-club-navy:hover {
+  color: #1e3a8a;
+}
+
+.hover\:bg-club-navy:hover {
+  background-color: #1e3a8a;
+}
+
+.hover\:bg-club-blue:hover {
+  background-color: #1e40af;
+} 

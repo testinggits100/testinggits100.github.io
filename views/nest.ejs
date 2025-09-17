@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEST - SEDS</title>
+    <link href="/css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+<%- include('partials/header') %>
+
+    <!-- Hero Section -->
+    <section class="seds-hero-gradient text-white py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <!-- NEST Logo -->
+                <div class="nest-logo-container mb-8" style="opacity: 0; transform: translateY(-50px);">
+                    <img src="/images/NESTpic.webp" alt="NEST Logo" class="w-64 h-64 mx-auto object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <div class="w-64 h-64 mx-auto bg-white bg-opacity-10 rounded-full flex items-center justify-center backdrop-blur-sm" style="display: none;">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-4">🐍</div>
+                            <div class="font-mono text-xl">NEST</div>
+                            <div class="font-mono text-sm">SWARM</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- NEST Title -->
+                <h1 class="text-6xl md:text-8xl lg:text-9xl font-bold mb-8 font-mono fade-in-element" style="opacity: 0;">
+                    NEST
+                </h1>
+                
+                <!-- Main Description -->
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-bold mb-8 text-blue-200 fade-in-element" style="opacity: 0;">
+                    Using snake robots to navigate the moon
+                </h2>
+                
+                <div class="font-mono text-sm mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    $ ./project_info.sh --name=nest --status=development --type=swarm
+                </div>
+                
+                <p class="text-xl md:text-3xl font-semibold mb-4 text-blue-200 fade-in-element" style="opacity: 0;">
+                    <span class="font-mono text-lg block mb-2">// PROJECT_TYPE:</span>
+                    <span>Networked Exploration Swarm Toolkit</span>
+                </p>
+                
+                <div class="font-mono text-sm mb-8 text-blue-200 bg-black bg-opacity-20 p-4 rounded border-l-4 border-yellow-300 fade-in-element" style="opacity: 0;">
+                    <div>STATUS: [ACTIVE_DEVELOPMENT]</div>
+                    <div>PREDECESSOR: COBRA_PROJECT</div>
+                    <div>AWARD: 2022.BIG_IDEA_CHALLENGE.ARTEMIS</div>
+                    <div>ARCHITECTURE: MULTI_AGENT_SWARM</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // PROJECT_OVERVIEW --verbose --output=detailed
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    nest.initialize()
+                </h2>
+            </div>
+            
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 font-mono">
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** PROJECT_FOUNDATION */</div>
+                    <p>
+                        Building on the success of our COBRA project, which won the first place Artemis Award in the 2022 BIG Idea Challenge, we have embarked on an ambitious new initiative: NEST (Networked Exploration Swarm Toolkit). This project aims to develop a swarm of small, snake-like robots capable of collaboratively exploring and mapping lunar terrains, particularly those that are challenging for traditional rovers.
+                    </p>
+                </div>
+                
+                <div class="bg-gray-100 p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2">/** BACKGROUND_AND_OBJECTIVES */</div>
+                    <p>
+                        The COBRA project demonstrated the viability of using snake-inspired robots for lunar exploration, utilizing slithering and tumbling locomotion to navigate the Moon's challenging surfaces. During COBRA's development, we created a mini-Cobra prototype to test early software designs and mobility mechanisms. The NEST project expands on this foundation by developing multiple mini-Cobra units, focusing on multi-agent control software to network them for coordinated exploration.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Goals Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <div class="font-mono text-sm text-gray-600 mb-4">
+                    // PROJECT_GOALS --list=primary --priority=high
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 font-mono">
+                    mission_objectives[]
+                </h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2 font-mono">/** MULTI_AGENT_CONTROL */</div>
+                    <h3 class="text-xl font-bold mb-2 font-mono">Develop Multi-Agent Control Software</h3>
+                    <p class="text-gray-700 font-mono text-sm">
+                        Implement and refine software that enables multiple mini-Cobra units to work together seamlessly, sharing data and coordinating their movements.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2 font-mono">/** NETWORKED_EXPLORATION */</div>
+                    <h3 class="text-xl font-bold mb-2 font-mono">Networked Exploration</h3>
+                    <p class="text-gray-700 font-mono text-sm">
+                        Utilize a hybrid communication model combining direct communication and mesh networking to ensure robust connectivity between units.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2 font-mono">/** SCALABLE_SYSTEMS */</div>
+                    <h3 class="text-xl font-bold mb-2 font-mono">Scalable and Adaptable Systems</h3>
+                    <p class="text-gray-700 font-mono text-sm">
+                        Create a system that can scale up and adapt to different lunar missions, with each unit contributing to the overall exploration and data collection efforts.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded border-l-4 border-club-blue">
+                    <div class="text-sm text-club-blue mb-2 font-mono">/** EDUCATION_OUTREACH */</div>
+                    <h3 class="text-xl font-bold mb-2 font-mono">Engage and Educate</h3>
+                    <p class="text-gray-700 font-mono text-sm">
+                        Provide hands-on experience for new students in robotic controls and inspire the local community's interest in STEM through interactive workshops and demonstrations.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://sedsnortheastern.slack.com/signup#/domain-signup" target="_blank" class="bg-club-blue text-white px-8 py-3 rounded font-semibold hover:bg-club-navy transition-colors font-mono">
+                    [JOIN_NEST_DEVELOPMENT] →
+                </a>
+            </div>
+        </div>
+    </section>
+
+<%- include('partials/footer') %>
+
+    <!-- Universal Header Script -->
+    <%- include('partials/header-script') %>
+
+    <!-- Page-specific scripts -->
+    <script>
+        // Typewriter effect
+        class TypeWriter {
+            constructor(element, speed = 50) {
+                this.element = element;
+                this.speed = speed;
+                this.originalText = element.textContent;
+                this.element.textContent = '';
+                this.element.style.borderRight = '2px solid #F05454';
+            }
+
+            async type() {
+                return new Promise((resolve) => {
+                    let i = 0;
+                    const timer = setInterval(() => {
+                        if (i < this.originalText.length) {
+                            this.element.textContent += this.originalText.charAt(i);
+                            i++;
+                        } else {
+                            clearInterval(timer);
+                            this.element.style.borderRight = 'none';
+                            resolve();
+                        }
+                    }, this.speed);
+                });
+            }
+        }
+
+        // Initialize animations on page load
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Logo fade-in from top
+            const logoContainer = document.querySelector('.nest-logo-container');
+            if (logoContainer) {
+                await new Promise(resolve => {
+                    logoContainer.style.transition = 'opacity 1s ease-out, transform 1s ease-out';
+                    logoContainer.style.opacity = '1';
+                    logoContainer.style.transform = 'translateY(0)';
+                    setTimeout(resolve, 1000);
+                });
+            }
+
+            // Fade in hero section elements sequentially
+            const fadeInElements = document.querySelectorAll('.fade-in-element');
+            for (let i = 0; i < fadeInElements.length; i++) {
+                const element = fadeInElements[i];
+                await new Promise(resolve => {
+                    element.style.transition = 'opacity 0.6s ease-out';
+                    element.style.opacity = '1';
+                    setTimeout(resolve, 400);
+                });
+            }
+
+            // Handle typewriter effects for other sections (if any)
+            const typewriterElements = document.querySelectorAll('.typewriter');
+            typewriterElements.forEach(el => {
+                if (!el.closest('.fade-in-element')) {
+                    el.style.opacity = '0';
+                }
+            });
+
+            // Show and type remaining typewriter elements
+            for (let i = 0; i < typewriterElements.length; i++) {
+                const element = typewriterElements[i];
+                if (!element.closest('.fade-in-element')) {
+                    element.style.transition = 'opacity 0.5s ease-out';
+                    element.style.opacity = '1';
+                    await new Promise(resolve => setTimeout(resolve, 300));
+                    
+                    const speed = element.dataset.speed ? parseInt(element.dataset.speed) : 50;
+                    const typewriter = new TypeWriter(element, speed);
+                    await typewriter.type();
+                    
+                    // Small delay between elements
+                    await new Promise(resolve => setTimeout(resolve, 200));
+                }
+            }
+        });
+    </script>
+</body>
+</html> 
